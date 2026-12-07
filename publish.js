@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[
+	'uyyhdxmq.cc',
 	'nxxfzrqs.cc',
 	'soaemlrs.cc',
-	'azvajsgj.cc',
 ];                                                                                                                  
 
 var JumpPage="https://nwykamtn.cc";
