@@ -42,7 +42,7 @@ var urls=[
 	'soaemlrs.cc',
 ];                                                                                                                  
 
-var JumpPage="https://nwykamtn.cc";
+var JumpPage="https://duthqbgou.cc";
 
 var newestUrls = [];
 
